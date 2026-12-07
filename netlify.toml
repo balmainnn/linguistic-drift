@@ -5,7 +5,7 @@
 
 [[redirects]]
   from = "/api/*"
-  to = "to = "https://linguistic-drift.onrender.com/api/:splat""
+  to = "https://linguistic-drift.onrender.com/api/:splat"
   status = 200
   force = true
 

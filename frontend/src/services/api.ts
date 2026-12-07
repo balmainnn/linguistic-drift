@@ -11,7 +11,9 @@ import type {
   SampleMetric,
 } from '../types/api'
 
-const BASE = '/api'
+const API_ROOT = (import.meta.env.VITE_API_URL ?? '').replace(/\/+$/, '')
+export const API_BASE = `${API_ROOT}/api`
+const BASE = API_BASE
 
 async function fetchJson<T>(url: string, init?: RequestInit): Promise<T> {
   const res = await fetch(url, init)

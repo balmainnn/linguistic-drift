@@ -22,7 +22,7 @@ const METRIC_LABELS: Record<MetricKey, string> = {
 }
 
 export const PaperReplicationPage: React.FC = () => {
-  const { data: metricsData, loading, error } = useApi(() => api.getMetrics(), [])
+  const { data: metricsData, loading, slow, error, retry } = useApi(() => api.getMetrics(), [])
   const { data: overviewData } = useApi(() => api.getOverview(), [])
   const [selectedMetric, setSelectedMetric] = useState<MetricKey>('mean_sentence_length')
   const [selectedRound, setSelectedRound] = useState<number>(5)
@@ -57,8 +57,24 @@ export const PaperReplicationPage: React.FC = () => {
     return { chartData: rows, unreliableProfiles: flagged }
   }, [metricsData, selectedMetric, selectedRound])
 
-  if (loading) return <p className="text-sm text-[#9299A5]">Loading metrics...</p>
-  if (error || !metricsData) return <p className="text-sm text-[#E09F3E]">Error: {error}</p>
+  if (loading) {
+    return (
+      <div className="space-y-2 text-sm text-[#9299A5]">
+        <p>Loading metrics...</p>
+        {slow && <p className="text-xs text-[#E09F3E]">The server may be waking up (up to 1 minute).</p>}
+      </div>
+    )
+  }
+  if (error || !metricsData) {
+    return (
+      <div className="space-y-2 text-sm">
+        <p className="text-[#E09F3E]">Error: {error}</p>
+        <button onClick={retry} className="text-xs text-[#4EA8DE] underline underline-offset-4 cursor-pointer">
+          Retry
+        </button>
+      </div>
+    )
+  }
 
   const logOdds = metricsData.log_odds_ordinary_r5_vs_baseline
 

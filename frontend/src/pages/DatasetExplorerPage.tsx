@@ -1,6 +1,6 @@
 import React, { useState } from 'react'
 import { useApi } from '../hooks/useApi'
-import { api } from '../services/api'
+import { API_BASE, api } from '../services/api'
 import type { DatasetSample } from '../types/api'
 
 export const DatasetExplorerPage: React.FC = () => {
@@ -9,7 +9,7 @@ export const DatasetExplorerPage: React.FC = () => {
   const [roundFilter, setRoundFilter] = useState<string>('')
   const [selectedSample, setSelectedSample] = useState<DatasetSample | null>(null)
 
-  const { data, loading, error } = useApi(
+  const { data, loading, slow, error, retry } = useApi(
     () =>
       api.getDataset({
         profile_id: profileFilter || undefined,
@@ -27,10 +27,10 @@ export const DatasetExplorerPage: React.FC = () => {
           All 88 texts below are synthetic research stimuli we wrote across 8 styles. Click any row to read the full text underneath.
         </p>
         <div className="flex gap-4 text-xs pt-1">
-          <a href="/api/export/csv" className="text-[#4EA8DE] underline underline-offset-4">
+          <a href={`${API_BASE}/export/csv`} className="text-[#4EA8DE] underline underline-offset-4">
             Download metrics CSV
           </a>
-          <a href="/api/export/json" className="text-[#4EA8DE] underline underline-offset-4">
+          <a href={`${API_BASE}/export/json`} className="text-[#4EA8DE] underline underline-offset-4">
             Download full JSON
           </a>
         </div>
@@ -86,8 +86,20 @@ export const DatasetExplorerPage: React.FC = () => {
         )}
       </section>
 
-      {loading && <p className="text-sm text-[#9299A5]">Loading dataset...</p>}
-      {error && <p className="text-sm text-[#E09F3E]">Error: {error}</p>}
+      {loading && (
+        <div className="space-y-1 text-sm text-[#9299A5]">
+          <p>Loading dataset...</p>
+          {slow && <p className="text-xs text-[#E09F3E]">The server may be waking up (up to 1 minute).</p>}
+        </div>
+      )}
+      {error && (
+        <div className="space-y-1 text-sm">
+          <p className="text-[#E09F3E]">Error: {error}</p>
+          <button onClick={retry} className="text-xs text-[#4EA8DE] underline underline-offset-4 cursor-pointer">
+            Retry
+          </button>
+        </div>
+      )}
 
       {data && (
         <table className="w-full text-xs">

@@ -13,7 +13,7 @@ import { useApi } from '../hooks/useApi'
 import { api } from '../services/api'
 
 export const StyleDriftExplorerPage: React.FC = () => {
-  const { data: pcaData, loading: pcaLoading } = useApi(() => api.getPCA(), [])
+  const { data: pcaData, loading: pcaLoading, slow, error, retry } = useApi(() => api.getPCA(), [])
   const { data: driftData } = useApi(() => api.getDrift(), [])
   const { data: convData } = useApi(() => api.getConvergence(), [])
 
@@ -48,8 +48,23 @@ export const StyleDriftExplorerPage: React.FC = () => {
     return driftData.feature_heatmap[condition]?.[String(round)] ?? null
   }, [driftData, condition, round])
 
-  if (pcaLoading || !pcaData) {
-    return <p className="text-sm text-[#9299A5]">Loading PCA coordinates...</p>
+  if (pcaLoading) {
+    return (
+      <div className="space-y-2 text-sm text-[#9299A5]">
+        <p>Loading PCA coordinates...</p>
+        {slow && <p className="text-xs text-[#E09F3E]">The server may be waking up (up to 1 minute).</p>}
+      </div>
+    )
+  }
+  if (error || !pcaData) {
+    return (
+      <div className="space-y-2 text-sm">
+        <p className="text-[#E09F3E]">Error: {error || 'Failed to load PCA coordinates'}</p>
+        <button onClick={retry} className="text-xs text-[#4EA8DE] underline underline-offset-4 cursor-pointer">
+          Retry
+        </button>
+      </div>
+    )
   }
 
   return (

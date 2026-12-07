@@ -12,10 +12,26 @@ import { useApi } from '../hooks/useApi'
 import { api } from '../services/api'
 
 export const OverviewPage: React.FC = () => {
-  const { data, loading, error } = useApi(() => api.getOverview(), [])
+  const { data, loading, slow, error, retry } = useApi(() => api.getOverview(), [])
 
-  if (loading) return <p className="text-sm text-[#9299A5]">Loading experiment results...</p>
-  if (error || !data) return <p className="text-sm text-[#E09F3E]">Error: {error}</p>
+  if (loading) {
+    return (
+      <div className="space-y-2 text-sm text-[#9299A5]">
+        <p>Loading experiment results...</p>
+        {slow && <p className="text-xs text-[#E09F3E]">The server may be waking up (up to 1 minute).</p>}
+      </div>
+    )
+  }
+  if (error || !data) {
+    return (
+      <div className="space-y-2 text-sm">
+        <p className="text-[#E09F3E]">Error: {error}</p>
+        <button onClick={retry} className="text-xs text-[#4EA8DE] underline underline-offset-4 cursor-pointer">
+          Retry
+        </button>
+      </div>
+    )
+  }
 
   const {
     metadata,

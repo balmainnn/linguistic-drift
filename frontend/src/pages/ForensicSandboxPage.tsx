@@ -13,6 +13,7 @@ export const ForensicSandboxPage: React.FC = () => {
   const [textB, setTextB] = useState(EXAMPLE_EDITED)
   const [ngram, setNgram] = useState<1 | 2>(1)
   const [loading, setLoading] = useState(false)
+  const [slow, setSlow] = useState(false)
   const [error, setError] = useState<string | null>(null)
   const [result, setResult] = useState<CompareResponse | null>(null)
   const [singleOnly, setSingleOnly] = useState<AnalyzeResponse | null>(null)
@@ -20,8 +21,10 @@ export const ForensicSandboxPage: React.FC = () => {
 
   const handleCompare = async () => {
     setLoading(true)
+    setSlow(false)
     setError(null)
     setSelectedSentenceIdx(null)
+    const timer = window.setTimeout(() => setSlow(true), 8000)
     try {
       if (textB.trim()) {
         const res = await api.compareTexts(textA, textB, ngram)
@@ -35,7 +38,9 @@ export const ForensicSandboxPage: React.FC = () => {
     } catch (err) {
       setError(err instanceof Error ? err.message : 'Analysis failed')
     } finally {
+      window.clearTimeout(timer)
       setLoading(false)
+      setSlow(false)
     }
   }
 
@@ -111,7 +116,17 @@ export const ForensicSandboxPage: React.FC = () => {
             <option value={1}>Log-odds: unigrams</option>
             <option value={2}>Log-odds: bigrams</option>
           </select>
-          {error && <span className="text-[#E09F3E]">{error}</span>}
+          {slow && loading && (
+            <span className="text-[#E09F3E]">The server may be waking up (up to 1 minute).</span>
+          )}
+          {error && (
+            <span className="flex items-center gap-2 text-[#E09F3E]">
+              <span>{error}</span>
+              <button onClick={handleCompare} className="text-[#4EA8DE] underline underline-offset-4 cursor-pointer">
+                Retry
+              </button>
+            </span>
+          )}
         </div>
       </section>
 

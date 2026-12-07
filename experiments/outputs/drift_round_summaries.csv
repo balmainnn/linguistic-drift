@@ -1,0 +1,13 @@
+condition,round,n,mean,sd,ci95_low,ci95_high
+ordinary_editing,0,8,0.0,0.0,0.0,0.0
+ordinary_editing,1,8,0.53627,0.42617,0.17998,0.89255
+ordinary_editing,2,8,0.65056,0.47593,0.25268,1.04845
+ordinary_editing,3,8,0.73882,0.60606,0.23214,1.2455
+ordinary_editing,4,8,0.71118,0.55326,0.24865,1.17372
+ordinary_editing,5,8,0.87607,0.47755,0.47683,1.27531
+style_preserving,0,8,0.0,0.0,0.0,0.0
+style_preserving,1,8,0.01509,0.01748,0.00048,0.0297
+style_preserving,2,8,0.02213,0.02637,8e-05,0.04417
+style_preserving,3,8,0.0562,0.10485,-0.03145,0.14385
+style_preserving,4,8,0.05933,0.10418,-0.02777,0.14642
+style_preserving,5,8,0.06142,0.10313,-0.0248,0.14764

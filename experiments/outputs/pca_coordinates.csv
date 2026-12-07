@@ -1,0 +1,89 @@
+sample_id,profile_id,profile_name,round,condition,pc1,pc2
+tech_docs_r0_baseline,tech_docs,Concise Technical Docs,0,baseline,0.10396,-2.73809
+tech_docs_r1_ordinary,tech_docs,Concise Technical Docs,1,ordinary_editing,-0.60186,-0.1248
+tech_docs_r2_ordinary,tech_docs,Concise Technical Docs,2,ordinary_editing,-1.38106,-0.31385
+tech_docs_r3_ordinary,tech_docs,Concise Technical Docs,3,ordinary_editing,-1.8078,0.00463
+tech_docs_r4_ordinary,tech_docs,Concise Technical Docs,4,ordinary_editing,-1.52848,1.13242
+tech_docs_r5_ordinary,tech_docs,Concise Technical Docs,5,ordinary_editing,-2.61792,2.11967
+tech_docs_r1_style_preserving,tech_docs,Concise Technical Docs,1,style_preserving,0.42315,-2.50642
+tech_docs_r2_style_preserving,tech_docs,Concise Technical Docs,2,style_preserving,0.04904,-2.76387
+tech_docs_r3_style_preserving,tech_docs,Concise Technical Docs,3,style_preserving,-0.2946,-2.97768
+tech_docs_r4_style_preserving,tech_docs,Concise Technical Docs,4,style_preserving,-0.69803,-3.0889
+tech_docs_r5_style_preserving,tech_docs,Concise Technical Docs,5,style_preserving,-0.69108,-3.08735
+personal_essay_r0_baseline,personal_essay,Reflective Personal Essay,0,baseline,3.42578,1.9158
+personal_essay_r1_ordinary,personal_essay,Reflective Personal Essay,1,ordinary_editing,0.49788,2.22009
+personal_essay_r2_ordinary,personal_essay,Reflective Personal Essay,2,ordinary_editing,0.7204,2.31655
+personal_essay_r3_ordinary,personal_essay,Reflective Personal Essay,3,ordinary_editing,0.84374,2.69028
+personal_essay_r4_ordinary,personal_essay,Reflective Personal Essay,4,ordinary_editing,-0.42558,3.27521
+personal_essay_r5_ordinary,personal_essay,Reflective Personal Essay,5,ordinary_editing,-1.02093,3.70973
+personal_essay_r1_style_preserving,personal_essay,Reflective Personal Essay,1,style_preserving,3.36484,2.42738
+personal_essay_r2_style_preserving,personal_essay,Reflective Personal Essay,2,style_preserving,3.25101,2.28476
+personal_essay_r3_style_preserving,personal_essay,Reflective Personal Essay,3,style_preserving,3.36146,1.15257
+personal_essay_r4_style_preserving,personal_essay,Reflective Personal Essay,4,style_preserving,3.3437,1.19955
+personal_essay_r5_style_preserving,personal_essay,Reflective Personal Essay,5,style_preserving,3.36713,1.18874
+academic_arg_r0_baseline,academic_arg,Academic Argumentative,0,baseline,-2.86906,-1.10519
+academic_arg_r1_ordinary,academic_arg,Academic Argumentative,1,ordinary_editing,-2.38551,-0.41185
+academic_arg_r2_ordinary,academic_arg,Academic Argumentative,2,ordinary_editing,-2.87505,-0.60114
+academic_arg_r3_ordinary,academic_arg,Academic Argumentative,3,ordinary_editing,-2.60414,-0.15294
+academic_arg_r4_ordinary,academic_arg,Academic Argumentative,4,ordinary_editing,-2.47707,0.11232
+academic_arg_r5_ordinary,academic_arg,Academic Argumentative,5,ordinary_editing,-2.9841,1.91989
+academic_arg_r1_style_preserving,academic_arg,Academic Argumentative,1,style_preserving,-3.10957,-1.27933
+academic_arg_r2_style_preserving,academic_arg,Academic Argumentative,2,style_preserving,-2.96946,-1.1479
+academic_arg_r3_style_preserving,academic_arg,Academic Argumentative,3,style_preserving,-3.11886,-1.2492
+academic_arg_r4_style_preserving,academic_arg,Academic Argumentative,4,style_preserving,-3.19242,-1.20688
+academic_arg_r5_style_preserving,academic_arg,Academic Argumentative,5,style_preserving,-3.19034,-1.24888
+informal_conv_r0_baseline,informal_conv,Informal Conversational,0,baseline,3.31318,-0.24899
+informal_conv_r1_ordinary,informal_conv,Informal Conversational,1,ordinary_editing,1.0159,1.41095
+informal_conv_r2_ordinary,informal_conv,Informal Conversational,2,ordinary_editing,-0.82773,0.43144
+informal_conv_r3_ordinary,informal_conv,Informal Conversational,3,ordinary_editing,-1.86401,-1.30493
+informal_conv_r4_ordinary,informal_conv,Informal Conversational,4,ordinary_editing,-2.65122,0.23336
+informal_conv_r5_ordinary,informal_conv,Informal Conversational,5,ordinary_editing,-2.61832,0.50859
+informal_conv_r1_style_preserving,informal_conv,Informal Conversational,1,style_preserving,3.27185,-0.26636
+informal_conv_r2_style_preserving,informal_conv,Informal Conversational,2,style_preserving,3.30204,-0.30993
+informal_conv_r3_style_preserving,informal_conv,Informal Conversational,3,style_preserving,3.27865,-0.35253
+informal_conv_r4_style_preserving,informal_conv,Informal Conversational,4,style_preserving,3.20358,-0.4184
+informal_conv_r5_style_preserving,informal_conv,Informal Conversational,5,style_preserving,3.30592,-0.32444
+journalistic_r0_baseline,journalistic,Journalistic Reporting,0,baseline,-1.27444,0.32637
+journalistic_r1_ordinary,journalistic,Journalistic Reporting,1,ordinary_editing,-1.58113,0.3667
+journalistic_r2_ordinary,journalistic,Journalistic Reporting,2,ordinary_editing,-1.62142,0.59555
+journalistic_r3_ordinary,journalistic,Journalistic Reporting,3,ordinary_editing,-1.58638,0.19695
+journalistic_r4_ordinary,journalistic,Journalistic Reporting,4,ordinary_editing,-2.00111,0.41657
+journalistic_r5_ordinary,journalistic,Journalistic Reporting,5,ordinary_editing,-1.54759,1.36072
+journalistic_r1_style_preserving,journalistic,Journalistic Reporting,1,style_preserving,-1.1196,0.31729
+journalistic_r2_style_preserving,journalistic,Journalistic Reporting,2,style_preserving,-1.17838,0.29933
+journalistic_r3_style_preserving,journalistic,Journalistic Reporting,3,style_preserving,-1.14936,0.30579
+journalistic_r4_style_preserving,journalistic,Journalistic Reporting,4,style_preserving,-1.0962,0.31761
+journalistic_r5_style_preserving,journalistic,Journalistic Reporting,5,style_preserving,-1.22428,0.20635
+research_notes_r0_baseline,research_notes,Analytical Research Notes,0,baseline,0.60194,-2.89289
+research_notes_r1_ordinary,research_notes,Analytical Research Notes,1,ordinary_editing,-0.04823,-0.0262
+research_notes_r2_ordinary,research_notes,Analytical Research Notes,2,ordinary_editing,0.65039,0.61972
+research_notes_r3_ordinary,research_notes,Analytical Research Notes,3,ordinary_editing,-0.04767,0.74149
+research_notes_r4_ordinary,research_notes,Analytical Research Notes,4,ordinary_editing,0.04728,0.34787
+research_notes_r5_ordinary,research_notes,Analytical Research Notes,5,ordinary_editing,-0.05305,3.10357
+research_notes_r1_style_preserving,research_notes,Analytical Research Notes,1,style_preserving,0.96024,-2.89494
+research_notes_r2_style_preserving,research_notes,Analytical Research Notes,2,style_preserving,1.02771,-3.04196
+research_notes_r3_style_preserving,research_notes,Analytical Research Notes,3,style_preserving,0.93564,-3.06283
+research_notes_r4_style_preserving,research_notes,Analytical Research Notes,4,style_preserving,0.90565,-3.06927
+research_notes_r5_style_preserving,research_notes,Analytical Research Notes,5,style_preserving,0.87421,-3.17571
+narrative_r0_baseline,narrative,Narrative Storytelling,0,baseline,2.87568,-0.98327
+narrative_r1_ordinary,narrative,Narrative Storytelling,1,ordinary_editing,-1.11097,0.90305
+narrative_r2_ordinary,narrative,Narrative Storytelling,2,ordinary_editing,-0.56942,1.2029
+narrative_r3_ordinary,narrative,Narrative Storytelling,3,ordinary_editing,-1.23942,0.59821
+narrative_r4_ordinary,narrative,Narrative Storytelling,4,ordinary_editing,-0.40977,1.62125
+narrative_r5_ordinary,narrative,Narrative Storytelling,5,ordinary_editing,-1.90064,2.08174
+narrative_r1_style_preserving,narrative,Narrative Storytelling,1,style_preserving,2.63189,-1.08427
+narrative_r2_style_preserving,narrative,Narrative Storytelling,2,style_preserving,2.84103,-1.09688
+narrative_r3_style_preserving,narrative,Narrative Storytelling,3,style_preserving,2.89879,-1.07872
+narrative_r4_style_preserving,narrative,Narrative Storytelling,4,style_preserving,2.67906,-0.86115
+narrative_r5_style_preserving,narrative,Narrative Storytelling,5,style_preserving,2.92885,-0.76079
+business_r0_baseline,business,Professional Business Communication,0,baseline,0.84368,0.15623
+business_r1_ordinary,business,Professional Business Communication,1,ordinary_editing,0.38751,0.72475
+business_r2_ordinary,business,Professional Business Communication,2,ordinary_editing,-0.01805,-0.00268
+business_r3_ordinary,business,Professional Business Communication,3,ordinary_editing,-0.0021,0.07373
+business_r4_ordinary,business,Professional Business Communication,4,ordinary_editing,-0.65878,0.87182
+business_r5_ordinary,business,Professional Business Communication,5,ordinary_editing,-0.05986,2.15848
+business_r1_style_preserving,business,Professional Business Communication,1,style_preserving,0.89862,0.2213
+business_r2_style_preserving,business,Professional Business Communication,2,style_preserving,0.96106,0.28574
+business_r3_style_preserving,business,Professional Business Communication,3,style_preserving,0.95195,0.12417
+business_r4_style_preserving,business,Professional Business Communication,4,style_preserving,0.92728,0.22205
+business_r5_style_preserving,business,Professional Business Communication,5,style_preserving,1.03037,0.24015

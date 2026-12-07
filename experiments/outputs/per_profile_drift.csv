@@ -1,0 +1,81 @@
+profile_id,profile_name,condition,round,cosine_drift_from_baseline,step_cosine_drift,euclidean_drift_z
+academic_arg,Academic Argumentative,ordinary_editing,1,0.043463,0.043463,1.1971
+academic_arg,Academic Argumentative,ordinary_editing,2,0.047688,0.073603,1.2134
+academic_arg,Academic Argumentative,ordinary_editing,3,0.079448,0.014392,1.5455
+academic_arg,Academic Argumentative,ordinary_editing,4,0.145402,0.018089,2.0808
+academic_arg,Academic Argumentative,ordinary_editing,5,0.401567,0.305315,4.491
+academic_arg,Academic Argumentative,style_preserving,1,0.002771,0.002771,0.3898
+academic_arg,Academic Argumentative,style_preserving,2,0.008587,0.007602,0.5306
+academic_arg,Academic Argumentative,style_preserving,3,0.011392,0.001554,0.6569
+academic_arg,Academic Argumentative,style_preserving,4,0.011663,0.002652,0.6944
+academic_arg,Academic Argumentative,style_preserving,5,0.012576,0.000976,0.7184
+business,Professional Business Communication,ordinary_editing,1,0.205598,0.205598,1.487
+business,Professional Business Communication,ordinary_editing,2,0.410021,0.192339,1.701
+business,Professional Business Communication,ordinary_editing,3,0.635505,0.167549,2.2565
+business,Professional Business Communication,ordinary_editing,4,0.271108,0.370206,1.9071
+business,Professional Business Communication,ordinary_editing,5,0.83865,0.533158,3.7744
+business,Professional Business Communication,style_preserving,1,0.003877,0.003877,0.2485
+business,Professional Business Communication,style_preserving,2,0.010487,0.002233,0.4129
+business,Professional Business Communication,style_preserving,3,0.005113,0.012734,0.2139
+business,Professional Business Communication,style_preserving,4,0.003961,0.002618,0.197
+business,Professional Business Communication,style_preserving,5,0.027964,0.01656,0.4816
+informal_conv,Informal Conversational,ordinary_editing,1,0.621871,0.621871,3.0774
+informal_conv,Informal Conversational,ordinary_editing,2,1.39398,0.392106,4.3976
+informal_conv,Informal Conversational,ordinary_editing,3,1.787544,0.402986,5.4119
+informal_conv,Informal Conversational,ordinary_editing,4,1.566307,0.19195,6.0489
+informal_conv,Informal Conversational,ordinary_editing,5,1.536041,0.021281,6.031
+informal_conv,Informal Conversational,style_preserving,1,0.001056,0.001056,0.1403
+informal_conv,Informal Conversational,style_preserving,2,0.001024,0.002097,0.1287
+informal_conv,Informal Conversational,style_preserving,3,0.00354,0.002739,0.2573
+informal_conv,Informal Conversational,style_preserving,4,0.008387,0.003337,0.3859
+informal_conv,Informal Conversational,style_preserving,5,0.004166,0.002357,0.2596
+journalistic,Journalistic Reporting,ordinary_editing,1,0.010613,0.010613,0.5688
+journalistic,Journalistic Reporting,ordinary_editing,2,0.029882,0.026664,1.0188
+journalistic,Journalistic Reporting,ordinary_editing,3,0.055217,0.027914,1.0007
+journalistic,Journalistic Reporting,ordinary_editing,4,0.01804,0.053312,1.0492
+journalistic,Journalistic Reporting,ordinary_editing,5,0.074594,0.075757,1.7949
+journalistic,Journalistic Reporting,style_preserving,1,0.003497,0.003497,0.2542
+journalistic,Journalistic Reporting,style_preserving,2,0.003524,0.002005,0.239
+journalistic,Journalistic Reporting,style_preserving,3,0.005348,0.000333,0.2909
+journalistic,Journalistic Reporting,style_preserving,4,0.010414,0.00112,0.4002
+journalistic,Journalistic Reporting,style_preserving,5,0.015926,0.004103,0.4921
+narrative,Narrative Storytelling,ordinary_editing,1,1.214617,1.214617,5.5227
+narrative,Narrative Storytelling,ordinary_editing,2,1.084532,0.10333,4.6843
+narrative,Narrative Storytelling,ordinary_editing,3,1.301031,0.145051,5.4091
+narrative,Narrative Storytelling,ordinary_editing,4,1.086453,0.132645,4.9554
+narrative,Narrative Storytelling,ordinary_editing,5,1.269357,0.034782,6.4791
+narrative,Narrative Storytelling,style_preserving,1,0.013203,0.013203,0.508
+narrative,Narrative Storytelling,style_preserving,2,0.012133,0.024039,0.4967
+narrative,Narrative Storytelling,style_preserving,3,0.015264,0.002973,0.5713
+narrative,Narrative Storytelling,style_preserving,4,0.017223,0.036256,0.5755
+narrative,Narrative Storytelling,style_preserving,5,0.007297,0.01417,0.3841
+personal_essay,Reflective Personal Essay,ordinary_editing,1,0.703312,0.703312,4.9673
+personal_essay,Reflective Personal Essay,ordinary_editing,2,0.662495,0.014848,4.8566
+personal_essay,Reflective Personal Essay,ordinary_editing,3,0.289515,0.496604,3.0323
+personal_essay,Reflective Personal Essay,ordinary_editing,4,0.562823,0.064927,4.5925
+personal_essay,Reflective Personal Essay,ordinary_editing,5,0.709294,0.026183,5.6559
+personal_essay,Reflective Personal Essay,style_preserving,1,0.022254,0.022254,0.9147
+personal_essay,Reflective Personal Essay,style_preserving,2,0.019756,0.003173,0.8495
+personal_essay,Reflective Personal Essay,style_preserving,3,0.311513,0.272908,3.1075
+personal_essay,Reflective Personal Essay,style_preserving,4,0.311933,0.001898,3.1279
+personal_essay,Reflective Personal Essay,style_preserving,5,0.311591,0.000142,3.1287
+research_notes,Analytical Research Notes,ordinary_editing,1,0.572064,0.572064,3.4196
+research_notes,Analytical Research Notes,ordinary_editing,2,0.781527,0.261569,4.1897
+research_notes,Analytical Research Notes,ordinary_editing,3,0.888671,0.059945,4.4369
+research_notes,Analytical Research Notes,ordinary_editing,4,0.840713,0.016084,4.1437
+research_notes,Analytical Research Notes,ordinary_editing,5,0.99386,0.508614,6.9523
+research_notes,Analytical Research Notes,style_preserving,1,0.021039,0.021039,0.7429
+research_notes,Analytical Research Notes,style_preserving,2,0.042476,0.009902,1.1161
+research_notes,Analytical Research Notes,style_preserving,3,0.048208,0.002916,1.1529
+research_notes,Analytical Research Notes,style_preserving,4,0.05143,0.000303,1.1809
+research_notes,Analytical Research Notes,style_preserving,5,0.052126,0.00127,1.2233
+tech_docs,Concise Technical Docs,ordinary_editing,1,0.918587,0.918587,3.4703
+tech_docs,Concise Technical Docs,ordinary_editing,2,0.794384,0.099013,3.3353
+tech_docs,Concise Technical Docs,ordinary_editing,3,0.873614,0.008541,3.8818
+tech_docs,Concise Technical Docs,ordinary_editing,4,1.198609,0.079773,4.8847
+tech_docs,Concise Technical Docs,ordinary_editing,5,1.185198,0.329132,6.393
+tech_docs,Concise Technical Docs,style_preserving,1,0.053032,0.053032,0.8364
+tech_docs,Concise Technical Docs,style_preserving,2,0.079014,0.023279,1.0069
+tech_docs,Concise Technical Docs,style_preserving,3,0.049228,0.026374,0.8754
+tech_docs,Concise Technical Docs,style_preserving,4,0.059605,0.049328,1.1283
+tech_docs,Concise Technical Docs,style_preserving,5,0.059713,1.4e-05,1.1276

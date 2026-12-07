@@ -1,0 +1,15 @@
+{
+  "dataset_name": "Linguistic Drift Synthetic Multi-Round Corpus",
+  "version": "1.0.0",
+  "synthetic": true,
+  "n_profiles": 8,
+  "n_rounds": 6,
+  "conditions": ["baseline", "ordinary_editing", "style_preserving"],
+  "total_samples": 88,
+  "disclosure": "All 88 texts in this dataset are SYNTHETIC research stimuli constructed to model multi-round stylistic drift vs. style-preserving revision. They are NOT authentic human essays from ArgRewrite-v2 or the Prolific RCT, and they are NOT outputs of any commercial LLM.",
+  "limitations": [
+    "Small sample size (n=8 profiles) limits statistical power for population-level inference.",
+    "Synthetic stimuli cannot substitute for empirical human-LLM interaction corpora (e.g., ArgRewrite-v2).",
+    "Reference frequency tables in reference_frequencies.json are derived from this finite synthetic corpus and reflect corpus-specific lexical contrasts rather than universal AI markers."
+  ]
+}

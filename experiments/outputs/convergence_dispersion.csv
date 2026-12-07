@@ -1,0 +1,13 @@
+condition,round,n_profiles,n_pairs,mean_pairwise_cosine_distance,sd_pairwise_cosine_distance,mean_centroid_dispersion_z,sd_centroid_dispersion_z
+ordinary_editing,0,8,28,1.13919,0.38585,3.09049,0.71625
+ordinary_editing,1,8,28,0.57108,0.21951,2.28496,0.55356
+ordinary_editing,2,8,28,0.50852,0.2582,2.13967,0.93975
+ordinary_editing,3,8,28,0.55533,0.26332,2.21486,0.66193
+ordinary_editing,4,8,28,0.42803,0.187,2.21374,0.48785
+ordinary_editing,5,8,28,0.34785,0.19121,2.69357,0.7734
+style_preserving,0,8,28,1.13919,0.38585,3.09049,0.71625
+style_preserving,1,8,28,1.13657,0.3686,3.11068,0.82699
+style_preserving,2,8,28,1.13705,0.38033,3.17507,0.71981
+style_preserving,3,8,28,1.11779,0.43897,3.03432,0.66995
+style_preserving,4,8,28,1.11468,0.41885,3.11878,0.67635
+style_preserving,5,8,28,1.11831,0.44588,3.15944,0.68735

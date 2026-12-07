@@ -51,7 +51,16 @@ export const OverviewPage: React.FC = () => {
         </h1>
         <p className="text-[#9299A5]">
           We wanted to see if repeatedly editing a text with an AI makes different writers sound the same.
-          This project is based on a 2026 paper by Abdulhai et al. (arXiv:2603.18161) called &ldquo;How LLMs Distort Our Written Language&rdquo;.
+          This project is based on a 2026 paper by Abdulhai et al. (
+          <a
+            href="https://arxiv.org/pdf/2603.18161"
+            target="_blank"
+            rel="noreferrer"
+            className="text-[#4EA8DE] underline underline-offset-4"
+          >
+            arXiv:2603.18161
+          </a>
+          ) called &ldquo;How LLMs Distort Our Written Language&rdquo;.
           Because we could not run live commercial LLM APIs or access their private user-study essays, we wrote 88 short synthetic texts ourselves across 8 distinct writing styles and measured how their sentence rhythm, vocabulary, and grammar change over 5 rounds of editing.
         </p>
         <p className="text-xs text-[#9299A5]">

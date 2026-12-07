@@ -50,6 +50,23 @@ export const Layout: React.FC<LayoutProps> = ({ activePage, onNavigate, children
         </header>
 
         <main className="py-8">{children}</main>
+
+        <footer className="pt-6 border-t border-[#262B35] text-xs text-[#9299A5] space-y-1">
+          <p>
+            This page was made fully by AI for your convenience; everything else was done and displayed by Shaheer Mansoor, Rakan Qasrawi, &amp; Shiv Chandra.
+          </p>
+          <p>
+            Reference paper:{' '}
+            <a
+              href="https://arxiv.org/pdf/2603.18161"
+              target="_blank"
+              rel="noreferrer"
+              className="text-[#4EA8DE] underline underline-offset-4"
+            >
+              https://arxiv.org/pdf/2603.18161
+            </a>
+          </p>
+        </footer>
       </div>
     </div>
   )

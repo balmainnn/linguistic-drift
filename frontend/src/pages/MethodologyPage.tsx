@@ -77,9 +77,19 @@ export const MethodologyPage: React.FC = () => {
         </div>
 
         <div className="space-y-1.5">
-          <h2 className="text-base font-medium text-[#E6E8EC]">6. Where we differ from the paper</h2>
+          <h2 className="text-base font-medium text-[#E6E8EC]">6. Feature standardization (the z-score scale)</h2>
           <p className="text-[#9299A5]">
-            Abdulhai et al. (2026) used neural sentence embeddings (MiniLM-L6-v2 and gemini-004), ArgRewrite-v2 essays, LIWC-22, and the NRC Emotion Lexicon. Because LIWC is proprietary and we kept everything local with no API keys, we used 10 open stylometric features and 88 synthetic texts we wrote ourselves.
+            Because MTLD (around 40–120) and pronoun ratio (around 0.00–0.15) live on completely different numerical scales, we standardize every feature using the mean and standard deviation of the 8 Round 0 baseline texts before computing cosine drift or PCA.
+          </p>
+          <pre className="text-xs font-mono-num text-[#9299A5] pt-1">
+            z_k = (x_k - mu_0,k) / sigma_0,k   (with sigma_0,k guarded at 1e-8)
+          </pre>
+        </div>
+
+        <div className="space-y-1.5">
+          <h2 className="text-base font-medium text-[#E6E8EC]">7. Where we differ from the paper</h2>
+          <p className="text-[#9299A5]">
+            Abdulhai et al. (2026) used neural sentence embeddings (MiniLM-L6-v2 and gemini-004), ArgRewrite-v2 essays, LIWC-22, and the NRC Emotion Lexicon. Because LIWC is proprietary and we kept everything local with no API keys, we used 10 open stylometric features and 88 synthetic research stimuli.
           </p>
         </div>
       </section>

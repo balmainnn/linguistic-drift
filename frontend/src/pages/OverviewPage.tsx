@@ -77,10 +77,10 @@ export const OverviewPage: React.FC = () => {
             arXiv:2603.18161
           </a>
           ) called &ldquo;How LLMs Distort Our Written Language&rdquo;.
-          Because we could not run live commercial LLM APIs or access their private user-study essays, we wrote 88 short synthetic texts ourselves across 8 distinct writing styles and measured how their sentence rhythm, vocabulary, and grammar change over 5 rounds of editing.
+          Because we could not run live commercial LLM APIs or access their private user-study essays, this experiment uses 88 short synthetic research stimuli across 8 distinct writing styles to measure how sentence rhythm, vocabulary, and grammar change over 5 rounds of editing.
         </p>
         <p className="text-xs text-[#9299A5]">
-          Note: We only had 88 texts and we wrote them ourselves, so treat this as an experiment, not proof.
+          Note: This corpus contains 88 synthetic research stimuli (not authentic human essays or commercial LLM outputs), so treat this as an experiment, not proof.
         </p>
       </section>
 

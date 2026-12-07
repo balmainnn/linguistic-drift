@@ -24,7 +24,7 @@ export const DatasetExplorerPage: React.FC = () => {
       <section className="space-y-2">
         <h1 className="text-xl font-medium text-[#E6E8EC]">Dataset</h1>
         <p className="text-[#9299A5]">
-          All 88 texts below are synthetic research stimuli we wrote across 8 styles. Click any row to read the full text underneath.
+          All 88 texts below are synthetic research stimuli across 8 styles. Click any row to read the full text underneath.
         </p>
         <div className="flex gap-4 text-xs pt-1">
           <a href={`${API_BASE}/export/csv`} className="text-[#4EA8DE] underline underline-offset-4">

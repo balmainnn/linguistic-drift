@@ -88,7 +88,7 @@ export const PaperReplicationPage: React.FC = () => {
           Here we plot the metrics we computed on our 88 synthetic texts side by side with the numbers reported in Abdulhai et al. (2026).
         </p>
         <p className="text-xs text-[#9299A5]">
-          Note: We only had 88 texts and we wrote them ourselves, so treat this as an experiment, not proof.
+          Note: This corpus contains 88 synthetic research stimuli (not authentic human essays or commercial LLM outputs), so treat this as an experiment, not proof.
         </p>
       </section>
 

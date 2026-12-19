@@ -66,8 +66,7 @@ export const OverviewPage: React.FC = () => {
           Do repeated edits make different writers sound the same
         </h1>
         <p className="text-[#9299A5]">
-          We wanted to see if repeatedly editing a text with an AI makes different writers sound the same.
-          This project is based on a 2026 paper by Abdulhai et al. (
+          When people ask an AI to &ldquo;polish&rdquo; their writing, it often does more than fix typos—it quietly rewrites sentences so everyone starts sounding the same. A 2026 paper (
           <a
             href="https://arxiv.org/pdf/2603.18161"
             target="_blank"
@@ -76,9 +75,22 @@ export const OverviewPage: React.FC = () => {
           >
             arXiv:2603.18161
           </a>
-          ) called &ldquo;How LLMs Distort Our Written Language&rdquo;.
-          Because we could not run live commercial LLM APIs or access their private user-study essays, this experiment uses 88 short synthetic research stimuli across 8 distinct writing styles to measure how sentence rhythm, vocabulary, and grammar change over 5 rounds of editing.
+          ) showed this happens in essays and peer reviews. We built this site to measure how much a text changes when it is edited over and over.
         </p>
+        <div className="space-y-1.5 text-[#9299A5]">
+          <p className="text-[#E6E8EC] font-medium">How it works in 3 simple steps:</p>
+          <ol className="list-decimal pl-5 space-y-1">
+            <li>
+              <strong className="text-[#E6E8EC] font-medium">8 writing styles:</strong> We test 8 different voices (casual chat, news report, technical manual, personal story, etc.) across 5 rounds of normal editing vs. 5 rounds of careful style-preserving editing (88 synthetic texts total).
+            </li>
+            <li>
+              <strong className="text-[#E6E8EC] font-medium">4 plain measurements:</strong> Our Python backend checks word variety (do you repeat words?), sentence rhythm (do sentence lengths vary?), word choices (which words get swapped in?), and grammar mix (do personal words like &ldquo;I&rdquo; disappear?).
+            </li>
+            <li>
+              <strong className="text-[#E6E8EC] font-medium">Live results &amp; sandbox:</strong> Every chart below is computed live by our Python code—and you can paste your own drafts in &ldquo;Try your own text&rdquo; to see what changes.
+            </li>
+          </ol>
+        </div>
         <p className="text-xs text-[#9299A5]">
           Note: This corpus contains 88 synthetic research stimuli (not authentic human essays or commercial LLM outputs), so treat this as an experiment, not proof.
         </p>

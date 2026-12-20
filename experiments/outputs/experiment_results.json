@@ -6872,7 +6872,7 @@
         "prior_count": 1.5
       },
       {
-        "term": "balanced",
+        "term": "requires",
         "log_odds": 0.9458,
         "variance": 0.888889,
         "z_score": 1.0031,
@@ -6890,7 +6890,7 @@
         "prior_count": 1.5
       },
       {
-        "term": "requires",
+        "term": "balanced",
         "log_odds": 0.9458,
         "variance": 0.888889,
         "z_score": 1.0031,
@@ -6908,43 +6908,7 @@
         "prior_count": 3.0
       },
       {
-        "term": "large-scale",
-        "log_odds": 0.9452,
-        "variance": 1.333333,
-        "z_score": 0.8185,
-        "target_count": 2,
-        "reference_count": 0,
-        "prior_count": 1.0
-      },
-      {
-        "term": "intervals",
-        "log_odds": 0.9452,
-        "variance": 1.333333,
-        "z_score": 0.8185,
-        "target_count": 2,
-        "reference_count": 0,
-        "prior_count": 1.0
-      },
-      {
-        "term": "moment",
-        "log_odds": 0.9452,
-        "variance": 1.333333,
-        "z_score": 0.8185,
-        "target_count": 2,
-        "reference_count": 0,
-        "prior_count": 1.0
-      },
-      {
-        "term": "keepsakes",
-        "log_odds": 0.9452,
-        "variance": 1.333333,
-        "z_score": 0.8185,
-        "target_count": 2,
-        "reference_count": 0,
-        "prior_count": 1.0
-      },
-      {
-        "term": "trade-off",
+        "term": "optimization",
         "log_odds": 0.9452,
         "variance": 1.333333,
         "z_score": 0.8185,
@@ -6954,6 +6918,42 @@
       },
       {
         "term": "ongoing",
+        "log_odds": 0.9452,
+        "variance": 1.333333,
+        "z_score": 0.8185,
+        "target_count": 2,
+        "reference_count": 0,
+        "prior_count": 1.0
+      },
+      {
+        "term": "analysis",
+        "log_odds": 0.9452,
+        "variance": 1.333333,
+        "z_score": 0.8185,
+        "target_count": 2,
+        "reference_count": 0,
+        "prior_count": 1.0
+      },
+      {
+        "term": "such",
+        "log_odds": 0.9452,
+        "variance": 1.333333,
+        "z_score": 0.8185,
+        "target_count": 2,
+        "reference_count": 0,
+        "prior_count": 1.0
+      },
+      {
+        "term": "which",
+        "log_odds": 0.9452,
+        "variance": 1.333333,
+        "z_score": 0.8185,
+        "target_count": 2,
+        "reference_count": 0,
+        "prior_count": 1.0
+      },
+      {
+        "term": "modern",
         "log_odds": 0.9452,
         "variance": 1.333333,
         "z_score": 0.8185,
@@ -7000,6 +7000,15 @@
         "prior_count": 2.0
       },
       {
+        "term": "only",
+        "log_odds": -1.2557,
+        "variance": 0.888889,
+        "z_score": -1.3319,
+        "target_count": 0,
+        "reference_count": 3,
+        "prior_count": 1.5
+      },
+      {
         "term": "why",
         "log_odds": -1.2557,
         "variance": 0.888889,
@@ -7018,15 +7027,6 @@
         "prior_count": 1.5
       },
       {
-        "term": "only",
-        "log_odds": -1.2557,
-        "variance": 0.888889,
-        "z_score": -1.3319,
-        "target_count": 0,
-        "reference_count": 3,
-        "prior_count": 1.5
-      },
-      {
         "term": "not",
         "log_odds": -0.7764,
         "variance": 0.43956,
@@ -7036,7 +7036,7 @@
         "prior_count": 2.5
       },
       {
-        "term": "me",
+        "term": "retries",
         "log_odds": -1.2549,
         "variance": 1.333333,
         "z_score": -1.0868,
@@ -7054,25 +7054,16 @@
         "prior_count": 1.0
       },
       {
-        "term": "anyway",
-        "log_odds": -1.2549,
-        "variance": 1.333333,
-        "z_score": -1.0868,
-        "target_count": 0,
-        "reference_count": 2,
-        "prior_count": 1.0
-      },
-      {
-        "term": "if",
-        "log_odds": -1.2549,
-        "variance": 1.333333,
-        "z_score": -1.0868,
-        "target_count": 0,
-        "reference_count": 2,
-        "prior_count": 1.0
-      },
-      {
         "term": "vs",
+        "log_odds": -1.2549,
+        "variance": 1.333333,
+        "z_score": -1.0868,
+        "target_count": 0,
+        "reference_count": 2,
+        "prior_count": 1.0
+      },
+      {
+        "term": "giant",
         "log_odds": -1.2549,
         "variance": 1.333333,
         "z_score": -1.0868,
@@ -7091,6 +7082,15 @@
       },
       {
         "term": "check",
+        "log_odds": -1.2549,
+        "variance": 1.333333,
+        "z_score": -1.0868,
+        "target_count": 0,
+        "reference_count": 2,
+        "prior_count": 1.0
+      },
+      {
+        "term": "me",
         "log_odds": -1.2549,
         "variance": 1.333333,
         "z_score": -1.0868,
@@ -7131,7 +7131,7 @@
         "prior_count": 1.5
       },
       {
-        "term": "before",
+        "term": "when",
         "log_odds": 0.2134,
         "variance": 0.40404,
         "z_score": 0.3357,
@@ -7140,7 +7140,7 @@
         "prior_count": 2.5
       },
       {
-        "term": "when",
+        "term": "before",
         "log_odds": 0.2134,
         "variance": 0.40404,
         "z_score": 0.3357,
@@ -7185,15 +7185,6 @@
         "prior_count": 7.0
       },
       {
-        "term": "to",
-        "log_odds": 0.0119,
-        "variance": 0.166667,
-        "z_score": 0.0292,
-        "target_count": 6,
-        "reference_count": 6,
-        "prior_count": 6.0
-      },
-      {
         "term": "we",
         "log_odds": 0.0119,
         "variance": 0.166667,
@@ -7212,6 +7203,15 @@
         "prior_count": 6.0
       },
       {
+        "term": "to",
+        "log_odds": 0.0119,
+        "variance": 0.166667,
+        "z_score": 0.0292,
+        "target_count": 6,
+        "reference_count": 6,
+        "prior_count": 6.0
+      },
+      {
         "term": "from",
         "log_odds": 0.0119,
         "variance": 0.25,
@@ -7221,7 +7221,7 @@
         "prior_count": 4.0
       },
       {
-        "term": "not",
+        "term": "for",
         "log_odds": 0.0119,
         "variance": 0.25,
         "z_score": 0.0238,
@@ -7230,7 +7230,7 @@
         "prior_count": 4.0
       },
       {
-        "term": "for",
+        "term": "on",
         "log_odds": 0.0119,
         "variance": 0.25,
         "z_score": 0.0238,
@@ -7259,7 +7259,7 @@
         "prior_count": 1.5
       },
       {
-        "term": "if",
+        "term": "with",
         "log_odds": -0.3255,
         "variance": 0.685714,
         "z_score": -0.3931,
@@ -7268,7 +7268,7 @@
         "prior_count": 1.5
       },
       {
-        "term": "need",
+        "term": "during",
         "log_odds": -0.3255,
         "variance": 0.685714,
         "z_score": -0.3931,
@@ -7286,7 +7286,7 @@
         "prior_count": 1.5
       },
       {
-        "term": "with",
+        "term": "need",
         "log_odds": -0.3255,
         "variance": 0.685714,
         "z_score": -0.3931,
@@ -7295,7 +7295,7 @@
         "prior_count": 1.5
       },
       {
-        "term": "during",
+        "term": "if",
         "log_odds": -0.3255,
         "variance": 0.685714,
         "z_score": -0.3931,

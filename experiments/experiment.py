@@ -136,7 +136,7 @@ def generate_figures(results: dict, out_dir: Path) -> list[str]:
         (axes[1, 0], "mean_sentence_length", "Mean Sentence Length (words)"),
         (axes[1, 1], "pos_unigram_entropy", "POS Unigram Entropy (bits)"),
     ]:
-        sns.boxplot(data=comp_df, x="condition", y=col_name, ax=ax, palette={"baseline": HUMAN_COLOR, "ordinary_editing": DRIFT_COLOR})
+        sns.boxplot(data=comp_df, x="condition", y=col_name, hue="condition", legend=False, ax=ax, palette={"baseline": HUMAN_COLOR, "ordinary_editing": DRIFT_COLOR})
         sns.stripplot(data=comp_df, x="condition", y=col_name, ax=ax, color=TEXT_COLOR, size=5, alpha=0.8)
         ax.set_title(label)
         ax.set_xlabel("")
